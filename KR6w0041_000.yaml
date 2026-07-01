@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6w0041/d/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西谷名目句解
+  edition:
+    short: d
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D41/D41n8904.xml
+    old_id: D41n8904
+hash: sha256:0a05788d58e34dabd29dc6554105d9f0aecbfca0f2478c89ea7e42f628dd84f4

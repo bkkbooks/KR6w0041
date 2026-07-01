@@ -1,0 +1,110 @@
+canonical_identifier: bkk:krp/KR6w0041/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0041/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西谷名目句解
+  identifiers:
+    krp: KR6w0041
+    cbeta: D41n8904
+    cbeta_old_id: D41n8904
+    authorityid: CA0008040
+    json_key: D8904
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D41/D41n8904.xml
+    old_id: D41n8904
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0041_000-D.yaml, hash: 'sha256:0a05788d58e34dabd29dc6554105d9f0aecbfca0f2478c89ea7e42f628dd84f4'}
+  - {seq: 1, filename: KR6w0041_001-D.yaml, hash: 'sha256:0553a05a9c9672e3134d8258bbdd8d75feaccefcca439502fcf7e1925da90879'}
+  - {seq: 2, filename: KR6w0041_002-D.yaml, hash: 'sha256:6ec64ab5a4a069a93610d63a9e1b278d4c4dab5f30cf38936c3487c984364040'}
+  - {seq: 3, filename: KR6w0041_003-D.yaml, hash: 'sha256:d244bc364d0becff38b6e1e01d0ebdc7c999bbe40ed9e0ba1259b3ee83920b68'}
+  - {seq: 4, filename: KR6w0041_004-D.yaml, hash: 'sha256:3558c6c95d456685059b595e69feff461bb6d634226eddc9b20078f7bbf48bef'}
+  - {seq: 5, filename: KR6w0041_005-D.yaml, hash: 'sha256:fd10f35b7cb5d4c371b062edb14a102d8b2e6883e094b13ee5cde68158ad3d10'}
+  - {seq: 6, filename: KR6w0041_006-D.yaml, hash: 'sha256:b260a2beb4889a661addc83498baec7e39320503c22ef05056eadaa777e7724a'}
+  - {seq: 7, filename: KR6w0041_007-D.yaml, hash: 'sha256:975b4202558f35d78cfde5ab7a9133719e06be276503caf7cb9c2ef9b90d55a7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0041_000-D.markers.yaml, hash: 'sha256:3b3ef45eac1534f39dcb57a80a078196b81c0e5673c6f7ab2ad798be4c89fd70'}
+  - {seq: 1, role: markers, filename: assets/KR6w0041_001-D.markers.yaml, hash: 'sha256:dc11ebf02e753cff9ad532dd8581e478409e619aad7cc0d3ff8c478b0ea40472'}
+  - {seq: 2, role: markers, filename: assets/KR6w0041_002-D.markers.yaml, hash: 'sha256:bef2a3600a12d623153dd4586b611f4e24dded7340d7c6739884da6849f747a7'}
+  - {seq: 3, role: markers, filename: assets/KR6w0041_003-D.markers.yaml, hash: 'sha256:dea815cefcc9668b08de31deebbe7dbb818b9e84a59167849d09cdff6642e320'}
+  - {seq: 4, role: markers, filename: assets/KR6w0041_004-D.markers.yaml, hash: 'sha256:fae9d661550b95dd030357849d1958995ae11532086b84c1e6140630868e28a1'}
+  - {seq: 5, role: markers, filename: assets/KR6w0041_005-D.markers.yaml, hash: 'sha256:b07605a4f914f80290509845bad271be758488042c9614775cfede97caf0d336'}
+  - {seq: 6, role: markers, filename: assets/KR6w0041_006-D.markers.yaml, hash: 'sha256:e21c02012f25d2296736ed5b6c445af16a0242941e0839fd8a257b8635dca0a0'}
+  - {seq: 7, role: markers, filename: assets/KR6w0041_007-D.markers.yaml, hash: 'sha256:3d6148f0d252588ef0c9b36d8fcb844bb33366b025da6d34f3fa0860f7a57186'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6w0041_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 28651
+  label: 西谷名目句解卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0041_D_002-juan-start
+    span:
+    - body
+    - 0
+    - 38248
+  label: 西谷名目句解卷二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0041_D_003-juan-start
+    span:
+    - body
+    - 0
+    - 36206
+  label: 西谷名目句解卷三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6w0041_D_004-juan-start
+    span:
+    - body
+    - 0
+    - 36942
+  label: 西谷名目鈔句解卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6w0041_D_005-juan-start
+    span:
+    - body
+    - 0
+    - 29338
+  label: 西谷名目句解卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6w0041_D_006-juan-start
+    span:
+    - body
+    - 0
+    - 31188
+  label: 西谷名目句解卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6w0041_D_007-juan-start
+    span:
+    - body
+    - 0
+    - 44185
+  label: 西谷名目句解卷之七
+  type: juan
+  level: 1
+hash: sha256:72555fc6ac742e95915851d0a943118e6918b75589796b90e22990fffbd897b6
